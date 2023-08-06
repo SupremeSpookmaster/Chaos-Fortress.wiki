@@ -12,29 +12,29 @@ Sounds are a very important aspect of any character. They communicate valuable i
 `sound_spawn_intro` - Plays when the character spawns for the first time. Defaults to `sound_spawn` if left blank.
 
 `sound_killed` - Plays when the character is killed.
-- `character` - Plays when the character is killed by a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+- `character` - Plays when the character is killed by a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_kill` - Plays when the character scores a kill.
-- `character` - Plays when the character kills a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+- `character` - Plays when the character kills a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_suicide` - Plays when the player accidentally kills themselves.
 
 `sound_assist` - Plays when the character scores an assist.
 
 `sound_replace` - These sounds replace all of the character's class dialogue, like FF2's `catch_phrase`.
-- `specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+- `specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
-`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_ultimate_ready` - Plays when this character's Ultimate Ability is ready.
 
 `sound_ultimate_activation` - Plays when this character uses their Ultimate Ability.
 
 `sound_ultimate_react_friendly` - Plays when a nearby ally uses their Ultimate Ability.
-- `distance` - Only trigger this sound if the Ultimate Ability was activated within X hammer units of this character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+- `distance` - Only trigger this sound if the Ultimate Ability was activated within X hammer units of this character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_ultimate_react_hostile` - Plays when a nearby enemy uses their Ultimate Ability. 
-- `distance` - Only trigger this sound if the Ultimate Ability was activated within X hammer units of this character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/_new#sound-variables)*** for more details.
+- `distance` - Only trigger this sound if the Ultimate Ability was activated within X hammer units of this character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `Custom Sounds` - ***Chaos Fortress*** supports custom sound cues. You can trigger them under your own custom circumstances in your plugin with CF_PlayRandomSound().
 
