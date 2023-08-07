@@ -24,7 +24,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 `sound_replace` - These sounds replace all of the character's class dialogue, like FF2's `catch_phrase`.
 - `specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
-`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
+`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_ultimate_ready` - Plays when this character's Ultimate Ability is ready.
 
