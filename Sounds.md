@@ -28,7 +28,13 @@ Sounds are a very important aspect of any character. They communicate valuable i
 
 `sound_ultimate_ready` - Plays when this character's Ultimate Ability is ready.
 
-`sound_ultimate_activation` - Plays when this character uses their Ultimate Ability.
+`sound_ultimate_activation` - Plays when this character uses their Ultimate Ability. Takes precedence over `sound_ultimate_activation_friendly`, `sound_ultimate_activation_hostile`, and `sound_ultimate_activation_self`.
+
+`sound_ultimate_activation_friendly` - Plays only to friendly players when this character uses their Ultimate Ability.
+
+`sound_ultimate_activation_hostile` - Plays only to enemies when this character uses their Ultimate Ability.
+
+`sound_ultimate_activation_self` - Plays only to the user when this character uses their Ultimate Ability.
 
 `sound_ultimate_react_friendly` - Plays when a nearby ally uses their Ultimate Ability.
 - `distance` - Only trigger this sound if the Ultimate Ability was activated within X hammer units of this character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
@@ -170,11 +176,29 @@ Sounds are a very important aspect of any character. They communicate valuable i
      "1" "chaos_fortress/john/ultimate_ready.mp3"
 }
 
-"sound_ultimate_activation"
+"sound_ultimate_activation_hostile"
 {
      "chaos_fortress/john/you_are_all_going_to_die_haha.mp3"
      {
           "global"     "1" 
+          "level"     "120" 
+     }
+}
+
+"sound_ultimate_activation_friendly"
+{
+     "chaos_fortress/john/they_are_all_going_to_die_haha.mp3"
+     {
+          "global"     "1"
+          "level"     "120" 
+     }
+}
+
+"sound_ultimate_activation_self"
+{
+     "chaos_fortress/john/i_am_going_to_kill_them_all_haha.mp3"
+     {
+          "level"     "120" 
      }
 }
 
