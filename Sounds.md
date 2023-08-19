@@ -52,7 +52,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 
 `volume` - The volume to use for this sound (min 0.0). ***Default: 1.0***
 
-`channel` - The sound channel (SNDCHAN) to use for this sound.
+`channel` - The sound channel (SNDCHAN) to use for this sound. ***Default: 7 (SNDCHAN_VOICE)***
 - `0` - SNDCHAN_AUTO
 - `1` - SNDCHAN_BODY
 - `2` - SNDCHAN_ITEM
