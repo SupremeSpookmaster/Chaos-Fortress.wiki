@@ -13,7 +13,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 
 `sound_killed` - Plays when the character is killed.
 - `sound_killed_(character config name here)` - Plays when the character is killed by a specific other character. Takes priority over `sound_killed`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
-- `sound_suicide` - Plays when the player accidentally kills themselves. Takes priority over `sound_killed` and `sound_killed_character`.
+- `sound_suicide` - Plays when the player accidentally kills themselves. Takes priority over `sound_killed` and `sound_killed_character` and `sound_killed_(character config name here)`.
 
 `sound_kill` - Plays when the character scores a kill.
 - `sound_kill_(character config name here)` - Plays when the character kills a specific other character. Takes priority over `sound_kill`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
