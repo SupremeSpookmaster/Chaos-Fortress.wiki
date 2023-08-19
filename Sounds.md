@@ -12,17 +12,16 @@ Sounds are a very important aspect of any character. They communicate valuable i
 `sound_spawn_intro` - Plays when the character spawns for the first time. Defaults to `sound_spawn` if left blank.
 
 `sound_killed` - Plays when the character is killed.
-- `character` - Plays when the character is killed by a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
+- `sound_killed_(character config name here)` - Plays when the character is killed by a specific other character. Takes priority over `sound_killed`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
+- `sound_suicide` - Plays when the player accidentally kills themselves. Takes priority over `sound_killed` and `sound_killed_character`.
 
 `sound_kill` - Plays when the character scores a kill.
-- `character` - Plays when the character kills a specific other character. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
-
-`sound_suicide` - Plays when the player accidentally kills themselves.
+- `sound_kill_(character config name here)` - Plays when the character kills a specific other character. Takes priority over `sound_kill`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_assist` - Plays when the character scores an assist.
 
 `sound_replace` - These sounds replace all of the character's class dialogue, like FF2's `catch_phrase`.
-- `specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
+- `sound_replace_specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. Takes priority over `sound_replace`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
@@ -111,11 +110,11 @@ Sounds are a very important aspect of any character. They communicate valuable i
      {
           "chance"     "0.66"
      }
-     "chaos_fortress/john/kill_bob.mp3"
-     {
-          "chance"     "1.0"
-          "character"  "bob"
-     }
+}
+
+"sound_kill_bob" //Triggered if this character kills a character with the CFG name "bob".
+{
+     "1"  "chaos_fortress/john/kill_bob.mp3"
 }
 
 "sound_killed"
@@ -127,6 +126,11 @@ Sounds are a very important aspect of any character. They communicate valuable i
      {
           "character"  "bob"
      }
+}
+
+"sound_killed_bob" //Triggered if this character is killed by a character with the CFG name "bob".
+{
+     "1"    "chaos_fortress/john/killed_bob.mp3"
 }
 ```
 
@@ -143,9 +147,12 @@ Sounds are a very important aspect of any character. They communicate valuable i
      {
           "chance"     "0.1"
      }
+}
+
+"sound_replace_specific_sound"
+{
      "chaos_fortress/john/push_the_cart.mp3" //Guaranteed to replace "vo/medic_cartstaycloseoffense01.mp3" whenever it triggers.
      {
-          "chance"     "1.0"
           "specific_sound"     "vo/medic_cartstaycloseoffense01.mp3"
      }
 }
