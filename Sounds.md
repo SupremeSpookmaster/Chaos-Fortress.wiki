@@ -23,7 +23,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 `sound_replace` - These sounds replace all of the character's class dialogue, like FF2's `catch_phrase`.
 - `sound_replace_specific_sound` - Functions the same as sound_replace, but only if a *specific* class dialogue is triggered. Useful for custom objective-related dialogue. Takes priority over `sound_replace`. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
-`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has extra variables which can be configured to determine the specific amount of damage which triggers this. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
+`sound_bighit` - Plays if the character survives taking a huge amount of damage. Has an extra variable which can be configured to determine the specific minimum required amount of damage which triggers this. See ***[Sound Variables](https://github.com/SupremeSpookmaster/Chaos-Fortress/wiki/Sounds#sound-variables)*** for more details.
 
 `sound_ultimate_ready` - Plays when this character's Ultimate Ability is ready.
 
@@ -56,13 +56,9 @@ Sounds are a very important aspect of any character. They communicate valuable i
 
 `chance` - The likelihood of this sound actually playing if it is triggered (0.0 - 1.0). ***Default: 1.0***
 
-`character` - The CFG name of the other character involved in this sound. Only used by `sound_kill` and `sound_killed`. ***Default: N/A***
-
-`specific_sound` - The specific sound file to replace with this sound if it plays. Used only by `sound_replace`. ***Default: N/A***
+`specific_sound` - The specific sound file to replace with this sound if it plays. Used only by `sound_replace_specific_sound`. ***Default: N/A***
 
 `damage_amount` - The minimum damage survived in one hit to trigger this sound. Used only by `sound_bighit`. ***Default: N/A***
-
-`damage_proportion` - The minimum damage survived in one hit to trigger this sound, relative to the character's max health. Used only by `sound_bighit`. ***Default: N/A***
 
 `distance` - Used by `sound_ultimate_react_friendly` and `sound_ultimate_react_hostile` to determine the max range in which this character will react to the activation of Ultimate Abilities. ***Default: 800.0***
 
