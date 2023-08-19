@@ -46,7 +46,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 # *Sound Variables*
 `level` - The sound level to use for this sound (1-255). ***Default: 100***
 
-`source` - The source of the sound.
+`source` - The source of the sound. ***Default: 0***
 - `0` - Plays to everyone, but is local to the player. Can be used with `level` to control how far away the sound can be heard.
 - `1` - Plays only to this character.
 
