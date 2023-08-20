@@ -129,11 +129,6 @@ Sounds are a very important aspect of any character. They communicate valuable i
 {
      "1" "chaos_fortress/john/killed_1.mp3"
      "2" "chaos_fortress/john/killed_2.mp3"
-
-     "chaos_fortress/john/killed_bob.mp3"
-     {
-          "character"  "bob"
-     }
 }
 
 "sound_killed_bob" //Triggered if this character is killed by a character with the CFG name "bob".
