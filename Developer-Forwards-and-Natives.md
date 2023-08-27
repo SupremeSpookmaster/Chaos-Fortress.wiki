@@ -32,7 +32,8 @@ Natives
 Forwards
 </summary>
 
-### CF_OnTakeDamageAlive and CF_OnPlayerRunCmd both have multiple forwards, all with the same variables. For the sake of organization, I will only list these variables once.
+***CF_OnTakeDamageAlive and CF_OnPlayerRunCmd both have multiple forwards, all with the same variables. For the sake of organization, I will only list these variables once.***
+
 `CF_OnTakeDamageAlive_Pre(int victim, int attacker, int inflictor, float damage, int damagetype, int weapon, float damageForce[3], float damagePosition[3], int damagecustom)` - Called whenever a player takes damage, before any modifications have been made. You may return an **Action** to alter the behavior of the damage instance (Plugin_Continue to change nothing, Plugin_Changed if you changed a variable such as the damage, Plugin_Handled or Plugin_Stop to prevent the damage from occurring entirely). **To keep things organized, use this in conjunction with the other CF_OnTakeDamageAlive forwards instead of the normal OnTakeDamageAlive SDKHook.**
 - `victim` - **int value**. The player who took damage.
 - `attacker` - **int value**. The player who dealt damage.
