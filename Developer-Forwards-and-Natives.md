@@ -1,5 +1,5 @@
 ### This wiki page outlines all of *Chaos Fortress*' forwards and natives, alongside descriptions of what they do and how they are intended to be used. 
-**NOTICE: In order to use any of these, you must #include <cf_core>.**
+**NOTICE: In order to use any of these, you must #include <cf_include>.**
 
 <details>
 <summary>
