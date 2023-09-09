@@ -52,7 +52,7 @@ This is a very small ability pack created for the sole purpose of changing the s
 
 **Sound Level** (soundpack_level)
 
-This ability passively changes the sound level and volume of a specified sound produced by the character using it. This is very useful on characters who have weapons which are too loud in-game, such as Mercenary's assault rifle.
+This ability passively changes the sound level and volume of a specified sound produced by the character using it. This is very useful on characters who have weapons which are too loud in-game, such as Mercenary's assault rifle which was so loud it broke the game's audio if more than two were firing it at the same time in close proximity.
 
 ```
 "ability_X"
