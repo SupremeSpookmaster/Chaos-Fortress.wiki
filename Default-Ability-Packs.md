@@ -62,8 +62,8 @@ This ability passively changes the sound level and volume of a specified sound p
 	"slot"			""				//Ability activation slot, completely irrelevant to this ability and does nothing.
 
 	"sound"			""				//The sound to detect, IE "weapons/shoot_smg.wav"
-	"level"			"85"				//The sound level to apply (0-255, 100 is default).
-	"volume"		"0.66"				//The volume to apply (0.0-1.0, 1.0 is default).
+	"level"			""				//The sound level to apply (0-255, 100 is default).
+	"volume"		""				//The volume to apply (0.0-1.0, 1.0 is default).
 			
 	"plugin_name"		"cf_soundpack"
 }
@@ -110,8 +110,8 @@ Throws a grenade launcher pipe after a very short delay, with specified velocity
 			
 	"slot"			""				//Ability activation slot.
 
-	"damage"		"200.0"				//Damage dealt.
-	"velocity"		"1200.0"			//Throw velocity.
+	"damage"		""				//Damage dealt.
+	"velocity"		""			        //Throw velocity.
 			
 	"plugin_name"		"cf_mercenary"
 }
