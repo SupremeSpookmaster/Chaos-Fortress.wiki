@@ -33,7 +33,7 @@ This ability gives the user a weapon. It is designed to work seamlessly with ***
 	"fire_sound"		""				//Optional sound slot (IE "sound_shoot_gun") as specified in "sounds" to use when this weapon shoots.
 	"duration"		""				//Optional weapon duration. If set to anything above 0.0, the weapon will be automatically unequipped after this much time has passed.
 			
-	"custom_attributes"					//Custom attribute support. Put all of your custom attributes in this section.
+	"custom_attributes"					//Custom attributes support. Put all of your custom attributes in this section.
 	{
 		"my_custom_attribute"		"my_custom_value"
 	}
@@ -57,7 +57,7 @@ This ability passively changes the sound level and volume of a specified sound p
 ```
 "ability_X"
 {
-	"ability_name"	"soundpack_level"
+	"ability_name"		"soundpack_level"
 			
 	"slot"			""				//Ability activation slot, completely irrelevant to this ability and does nothing.
 
@@ -65,7 +65,55 @@ This ability passively changes the sound level and volume of a specified sound p
 	"level"			"85"				//The sound level to apply (0-255, 100 is default).
 	"volume"		"0.66"				//The volume to apply (0.0-1.0, 1.0 is default).
 			
-	"plugin_name"	"cf_soundpack"
+	"plugin_name"		"cf_soundpack"
+}
+```
+
+</details>
+
+## Mercenary (cf_mercenary)
+This ability pack manages all abilities which were made specifically for Mercenary.
+
+<details>
+
+<summary>Click to view all abilities provided by cf_mercenary.</summary>
+
+**Sprint** (merc_sprint)
+
+Allows the user to sprint while holding the ability's activation key. This is a ***held ability***, and does nothing if it is not assigned to an ability slot marked as being a held ability.
+
+```
+"ability_X"
+{
+	"ability_name"		"merc_sprint"
+			
+	"slot"			""				//Ability activation slot. REMINDER: THIS IS A HELD ABILITY! It does NOTHING if it is not placed in a held ability slot.
+	
+	"max_duration"		""				//The max duration the sprint can be used.
+	"cooldown"		""				//Cooldown duration per second of use.
+	"min_cd"		""				//Minimum cooldown duration.
+	"max_cd"		""				//Maximum cooldown duration.
+	"potency"		""				//Speed bonus attribute used.
+			
+	"plugin_name"		"cf_mercenary"
+}
+```
+
+**Frag Grenade** (merc_frag)
+
+Throws a grenade launcher pipe, with specified velocity and damage.
+
+```
+"ability_X"
+{
+	"ability_name"		"merc_frag"
+			
+	"slot"			""				//Ability activation slot.
+
+	"damage"		"200.0"				//Damage dealt.
+	"velocity"		"1200.0"			//Throw velocity.
+			
+	"plugin_name"		"cf_mercenary"
 }
 ```
 
