@@ -1,0 +1,72 @@
+### This page lists all of the abilities used to make each of the default characters in *Chaos Fortress.*
+The majority of these abilities are universal, meaning they will work on any character regardless of whether or not it was specifically made for them. This *does not* include the small handful of non-universal abilities, which are marked with an asterisk (*).
+
+## Generic Abilities Pack (cf_generic_abilities)
+This ability pack was designed to handle any and all common, or "generic", abilities, such as spawning weapons.
+<details>
+
+<summary>Click to view all abilities provided by cf_generic_abilities.</summary>
+
+**Generic Weapon** (cf_generic_weapon)
+
+This ability gives the user a weapon. It is designed to work seamlessly with ***Chaos Fortress***' weapon spawning system, giving it additional functionality such as custom attribute support and ability activation when it attacks.
+
+```
+"ability_X"
+{
+	"ability_name"		"generic_weapon"
+			
+	"slot"			""				//Ability activation slot.
+			
+	"classname"		""				//The weapon's classname.
+	"index"			""				//The weapon's index.
+	"level"			""				//The weapon's level. Purely cosmetic.
+	"quality"		""				//The weapon's quality. Purely cosmetic.
+	"weapon_slot"		""				//The weapon's slot. 0 is primary, 1 is secondary, 2 is melee.
+	"reserve"		""				//Ammo held on reserve.
+	"clip"			""				//Ammo in the clip.
+	"attributes"		""				//The weapon's attributes.
+	"visible"		""				//If set to 1, the weapon can be seen by players. Otherwise, it is invisible. The weapon will ALWAYS be visible to the user in first-person, set "model_override" to "models/empty.mdl" if you want it to be completely invisible to everybody.
+	"unequip"		""				//When this weapon is spawned, should the weapon previously held in this weapon's slot be unequipped?
+	"fire_ability"		""				//Optional ability name of the ability to activate when this weapon shoots.
+	"fire_plugin"		""				//Optional plugin name of the ability to activate when this weapon shoots.
+	"fire_sound"		""				//Optional sound slot (IE "sound_shoot_gun") as specified in "sounds" to use when this weapon shoots.
+	"duration"		""				//Optional weapon duration. If set to anything above 0.0, the weapon will be automatically unequipped after this much time has passed.
+			
+	"custom_attributes"					//Custom attribute support. Put all of your custom attributes in this section.
+	{
+		"my_custom_attribute"		"my_custom_value"
+	}
+			
+	"plugin_name"		"cf_generic_abilities"
+}
+```
+
+</details>
+
+## Sound Pack (cf_soundpack)
+This is a very small ability pack created for the sole purpose of changing the sound level of a specific sound produced by the character using it or their weapon.
+<details>
+
+<summary>Click to view all abilities provided by cf_soundpack.</summary>
+
+**Sound Level** (soundpack_level)
+
+This ability passively changes the sound level and volume of a specified sound produced by the character using it. This is very useful on characters who have weapons which are too loud in-game, such as Mercenary's assault rifle.
+
+```
+"ability_X"
+{
+	"ability_name"	"soundpack_level"
+			
+	"slot"			""				//Ability activation slot, completely irrelevant to this ability and does nothing.
+
+	"sound"			""				//The sound to detect, IE "weapons/shoot_smg.wav"
+	"level"			"85"				//The sound level to apply (0-255, 100 is default).
+	"volume"		"0.66"				//The volume to apply (0.0-1.0, 1.0 is default).
+			
+	"plugin_name"	"cf_soundpack"
+}
+```
+
+</details>
