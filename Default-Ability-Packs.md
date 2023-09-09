@@ -80,7 +80,7 @@ This ability pack manages all abilities which were made specifically for Mercena
 
 **Sprint** (merc_sprint)
 
-Allows the user to sprint while holding the ability's activation key. This is a ***held ability***, and does nothing if it is not assigned to an ability slot marked as being a held ability.
+Allows the user to sprint while holding the ability's activation key. This is a ***held ability***, and does nothing if it is not assigned to an ability slot marked as being a held ability. This ability utilizes two custom sound slots: `sound_merc_sprint_start` is used when the sprint begins, and `sound_merc_sprint_end` is used when the sprint ends.
 
 ```
 "ability_X"
@@ -101,7 +101,7 @@ Allows the user to sprint while holding the ability's activation key. This is a 
 
 **Frag Grenade** (merc_frag)
 
-Throws a grenade launcher pipe, with specified velocity and damage.
+Throws a grenade launcher pipe after a very short delay, with specified velocity and damage. This ability utilizes one custom sound slot: `sound_merc_grenade` is used when the grenade is actually thrown.
 
 ```
 "ability_X"
