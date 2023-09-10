@@ -1,5 +1,5 @@
 ### This page lists all of the abilities used to make each of the default characters in *Chaos Fortress.*
-The majority of these abilities are universal, meaning they will work on any character regardless of whether or not it was specifically made for them. This *does not* include the small handful of non-universal abilities, which are marked with an asterisk (*).
+The majority of these abilities are universal, meaning they will work on any character regardless of whether or not it was specifically made for them. This *does not* include the small handful of non-universal abilities, which are marked with a red exclamation point icon (❗).
 
 ## Generic Abilities Pack (cf_generic_abilities)
 This ability pack was designed to handle any and all common, or "generic", abilities, such as spawning weapons.
