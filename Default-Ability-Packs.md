@@ -45,6 +45,21 @@ This ability utilizes a custom sound slot: `sound_timed_weapon_removed_classname
 }
 ```
 
+**Generic Conditions** (generic_conditions)
+
+This ability simply applies TF2 conditions to the client.
+```
+"ability_X"
+{
+	"ability_name"		"generic_conditions"
+			
+	"slot"			""				//Ability activation slot.
+			
+	"conds"			""				//Conditions to be applied, as well as their durations, separated by semicolons as such: condition ; duration ; condition ; duration, etc etc.
+			
+	"plugin_name"		"cf_generic_abilities"
+}
+```
 </details>
 
 ## Sound Pack (cf_soundpack)
