@@ -33,7 +33,8 @@ This ability utilizes a custom sound slot: `sound_timed_weapon_removed_classname
 	"fire_ability"		""				//Optional ability name of the ability to activate when this weapon shoots.
 	"fire_plugin"		""				//Optional plugin name of the ability to activate when this weapon shoots.
 	"fire_sound"		""				//Optional sound slot (IE "sound_shoot_gun") as specified in "sounds" to use when this weapon shoots.
-	"duration"		""				//Optional weapon duration. If set to anything above 0.0, the weapon will be automatically unequipped after this much time has passed.
+	"force_switch"		""				//Force the player to switch to this weapon? 0: No, anything else: yes.
+        "duration"		""				//Optional weapon duration. If set to anything above 0.0, the weapon will be automatically unequipped after this much time has passed.
 			
 	"custom_attributes"					//Custom attributes support. Put all of your custom attributes in this section.
 	{
