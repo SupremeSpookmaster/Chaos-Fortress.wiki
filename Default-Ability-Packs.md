@@ -47,7 +47,7 @@ This ability utilizes a custom sound slot: `sound_timed_weapon_removed_classname
 
 **Generic Conditions** (generic_conditions)
 
-This ability simply applies TF2 conditions to the client.
+This ability simply applies [TF2 conditions](https://wiki.teamfortress.com/wiki/Cheats) to the client.
 ```
 "ability_X"
 {
