@@ -9,7 +9,9 @@ This ability pack was designed to handle any and all common, or "generic", abili
 
 **Generic Weapon** (cf_generic_weapon)
 
-This ability gives the user a weapon. It is designed to work seamlessly with ***Chaos Fortress***' weapon spawning system, giving it additional functionality such as custom attribute support and ability activation when it attacks. This ability utilizes a custom sound slot: `sound_timed_weapon_removed_classname` is called when a timed weapon is unequipped, where classname is replaced with the classname of the weapon which was unequipped. So, for example, if we equip a timed weapon with the classname "tf_weapon_knife", this ability will trigger a sound slot titled `sound_timed_weapon_removed_tf_weapon_knife`.
+This ability gives the user a weapon. It is designed to work seamlessly with ***Chaos Fortress***' weapon spawning system, giving it additional functionality such as custom attribute support and ability activation when it attacks. 
+
+This ability utilizes a custom sound slot: `sound_timed_weapon_removed_classname` is called when a timed weapon is unequipped, where classname is replaced with the classname of the weapon which was unequipped. So, for example, if we equip a timed weapon with the classname "tf_weapon_knife", this ability will trigger a sound slot titled `sound_timed_weapon_removed_tf_weapon_knife` when that weapon reaches its time limit and is unequipped.
 
 ```
 "ability_X"
