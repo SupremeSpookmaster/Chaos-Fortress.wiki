@@ -130,6 +130,7 @@ Throws a grenade launcher pipe after a very short delay, with specified velocity
 
 	"damage"		""				//Damage dealt.
 	"velocity"		""			        //Throw velocity.
+        "is_jarate"		""				//This is only used by Mercenary and will only work as intended on sniper class characters, set it to 0 for any other character. Gives the character a Festive Jarate and then immediately forces them to throw it, to simulate the act of throwing a grenade. If you REALLY want to use this, copy Mercenary's "generic_weapon_frag" into your config's abilities section.
 			
 	"plugin_name"		"cf_mercenary"
 }
