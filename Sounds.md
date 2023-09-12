@@ -48,11 +48,13 @@ Sounds are a very important aspect of any character. They communicate valuable i
 
 `source` - The source of the sound. ***Default: 0***
 - `0` - Plays to everyone, but is local to the player. Can be used with `level` to control how far away the sound can be heard.
-- `1` - Plays only to this character.
+- `1` - Plays only to this character. This is forced for `sound_ultimate_activation_self` and cannot be changed.
+- `2` - Plays only to friendly players, not including this player. This is forced for `sound_ultimate_activation_friendly` and cannot be changed.
+- `3` - Plays only to hostile players. This is forced for `sound_ultimate_activation_hostile` and cannot be changed.
 
 `volume` - The volume to use for this sound (min 0.0). ***Default: 1.0***
 
-`channel` - The sound channel (SNDCHAN) to use for this sound. ***Default: 7 (SNDCHAN_VOICE)***
+`channel` - The sound channel (SNDCHAN) to use for this sound. All Ultimate activation sounds are forced to `4` and cannot be changed. ***Default: 7 (SNDCHAN_VOICE)***
 - `0` - SNDCHAN_AUTO
 - `1` - SNDCHAN_BODY
 - `2` - SNDCHAN_ITEM
