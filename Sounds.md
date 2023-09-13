@@ -66,7 +66,7 @@ Sounds are a very important aspect of any character. They communicate valuable i
 - `8` - SNDCHAN_VOICE_BASE
 - `9` - SNDCHAN_WEAPON
 
-`global` - If set to any value above 0, this sound will play at max volume to ALL players, regardless of where they are. ***Default: 0***
+`global` - If set to any value above 0, this sound will play at max volume to ALL players, regardless of where they are. This is enabled by default for all Ultimate activation sounds and must be manually disabled. ***Default: 0***
 
 `chance` - The likelihood of this sound actually playing if it is triggered (0.0 - 1.0). ***Default: 1.0***
 
