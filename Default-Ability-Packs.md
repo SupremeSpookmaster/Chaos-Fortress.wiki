@@ -7,7 +7,7 @@ This ability pack was designed to handle any and all common, or "generic", abili
 
 <summary>Click to view all abilities provided by cf_generic_abilities.</summary>
 
-**Generic Weapon** (cf_generic_weapon)
+**Generic Weapon** (generic_weapon)
 
 This ability gives the user a weapon. It is designed to work seamlessly with ***Chaos Fortress***' weapon spawning system, giving it additional functionality such as custom attribute support and ability activation when it attacks. 
 
