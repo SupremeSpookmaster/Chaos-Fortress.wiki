@@ -60,6 +60,25 @@ This ability simply applies [TF2 conditions](https://wiki.teamfortress.com/wiki/
 	"plugin_name"		"cf_generic_abilities"
 }
 ```
+
+**Generic Cooldown** (generic_cooldown)
+
+This ability forces a cooldown on a given ability slot. Useful for if you need to block a certain ability slot while another one is active, or if you want an ability with a global cooldown.
+```
+"ability_X"
+{
+	"ability_name"		"generic_cooldown"		//Ability activation slot.
+			
+	"slot"			""
+			
+	"cd_slot"		""				//Ability slot to place on cooldown. 1 for ult, 2 for M2, 3 for M3, 4 for reload. Defaults to cf_abilitytype_custom.
+	"override"		""				//If set to anything other than 0, this will override whatever the chosen slot's current cooldown is.
+	"duration"		""				//Cooldown duration.
+	"delay"			""				//If set to anything other than 0, the cooldown is delayed by one frame so this doesn't interfere with other cooldown application sources.
+			
+	"plugin_name"		"cf_generic_abilities"
+}
+```
 </details>
 
 ## Sound Pack (cf_soundpack)
