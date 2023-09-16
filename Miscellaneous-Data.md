@@ -1,5 +1,35 @@
 ### This page lists all of the miscellaneous data used by ***Chaos Fortress***' forwards and natives.
 
+# *Ability Slots*
+The `slot` parameter is one which you will find in every ability in a standard ***Chaos Fortress*** ability config. This simply refers to the event which triggers the ability.
+<details>
+
+<summary>Click here to display a list of all ability slots.</summary>
+
+`1` - Triggered when the player activates their ultimate ability. Internally referred to as `CF_AbilityType_Ult`.
+
+`2` - Triggered when the player activates their M2 ability. Internally referred to as `CF_AbilityType_M2`.
+
+`3` - Triggered when the player activates their M3 ability. Internally referred to as `CF_AbilityType_M3`.
+
+`4` - Triggered when the player activates their reload ability. Internally referred to as `CF_AbilityType_Reload`.
+
+`5` - Triggered when the player gains any amount of their character's special resource. Internally referred to as `CF_AbilityType_SpecialResourceGained`.
+
+`6` - Triggered when the player loses any amount of their character's special resource. Internally referred to as `CF_AbilityType_SpecialResourceLost`.
+
+`7` - Triggered when the player's special resource is modified in any way. Internally referred to as `CF_AbilityType_SpecialResourceChanged`.
+
+`8` - Triggered when the player's Ultimate Ability gains charge. Internally referred to as `CF_AbilityType_UltChargeGained`.
+
+`9` - Triggered when the player's Ultimate Ability loses charge. Internally referred to as `CF_AbilityType_UltChargeLost`.
+
+`10` - Triggered when the player's Ultimate Ability charge is modified in any way. Internally referred to as `CF_AbilityType_UltChargeChanged`.
+
+`All Other Values` - For advanced users only. Abilities which use slots not listed here are not automatically activated by any event in ***Chaos Fortress***, and must be activated manually via a custom ability plugin.
+
+</details>
+
 # *Paint Indexes*
 ***EXTERNAL CREDIT:*** This feature was ported from [PC Gamer's "Wearit" plugin](https://forums.alliedmods.net/showthread.php?t=329412) on AlliedMods.
 
