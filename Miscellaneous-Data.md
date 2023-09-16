@@ -1,7 +1,7 @@
 ### This page lists all of the miscellaneous data used by ***Chaos Fortress***' forwards and natives.
 
 # *Ability Slots*
-The `slot` parameter is one which you will find in every ability in a standard ***Chaos Fortress*** ability config. This simply refers to the event which triggers the ability.
+The `slot` parameter is one which you will find is used by every ability in a standard ***Chaos Fortress*** ability config. This simply refers to the event which triggers the ability.
 <details>
 
 <summary>Click here to display a list of all ability slots.</summary>
