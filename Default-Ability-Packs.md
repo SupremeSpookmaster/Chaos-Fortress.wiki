@@ -1,5 +1,10 @@
 ### This page lists all of the abilities used to make each of the default characters in *Chaos Fortress.*
-The majority of these abilities are universal, meaning they will work on any character regardless of whether or not it was specifically made for them. This *does not* include the small handful of non-universal abilities, which are marked with a red exclamation point icon (❗).
+The majority of these abilities are universal, meaning they will work on any character regardless of whether or not it was specifically made for them. 
+
+Certain abilities may be marked with the following symbol(s) to indicate important information:
+ - ⚠️: This ability was specifically designed for one particular character. You are not recommended to use it on any other character(s); it will still work as intended if you decide to do so, you just won't have much control over specific details.
+ - ❗: This ability WILL NOT work as intended (or in some cases, at all) on ANY character other than the one it was specifically made for. It is highly recommended that you instead either find a different ability or make your own.
+ - ⏬: This is a held ability, and will only work as intended if placed in a held ability slot.
 
 ## Generic Abilities Pack (cf_generic_abilities)
 This ability pack was designed to handle any and all common, or "generic", abilities, such as spawning weapons.
@@ -115,9 +120,9 @@ This ability pack manages all abilities which were made specifically for Mercena
 
 <summary>Click to view all abilities provided by cf_mercenary.</summary>
 
-**Sprint** (merc_sprint)
+⏬ **Sprint** (merc_sprint) ⏬
 
-Allows the user to sprint while holding the ability's activation key. This is a ***held ability***, and does nothing if it is not assigned to an ability slot marked as being a held ability. This ability utilizes two custom sound slots: `sound_merc_sprint_start` is used when the sprint begins, and `sound_merc_sprint_end` is used when the sprint ends.
+Allows the user to sprint while active. This ability utilizes two custom sound slots: `sound_merc_sprint_start` is used when the sprint begins, and `sound_merc_sprint_end` is used when the sprint ends.
 
 ```
 "ability_X"
