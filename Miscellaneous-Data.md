@@ -36,7 +36,7 @@ The `slot` parameter is one which you will find is used by every ability in a st
 The `paint` parameter is used exclusively by wearables, as seen in the example config as well as the native, `CF_AttachWearable`.
 <details>
 
-<summary>Click here to display all paint indexes.</summary>
+<summary>Click here to display all paint indices.</summary>
 
 `1` - A Color Similar to Slate
 
