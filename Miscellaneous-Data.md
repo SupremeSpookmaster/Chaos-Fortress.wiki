@@ -30,7 +30,7 @@ The `slot` parameter is one which you will find is used by every ability in a st
 
 </details>
 
-# *Paint Indexes*
+# *Paint Indices*
 ***EXTERNAL CREDIT:*** This feature was ported from [PC Gamer's "Wearit" plugin](https://forums.alliedmods.net/showthread.php?t=329412) on AlliedMods.
 
 The `paint` parameter is used exclusively by wearables, as seen in the example config as well as the native, `CF_AttachWearable`.
