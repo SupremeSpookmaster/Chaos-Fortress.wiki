@@ -1,3 +1,6 @@
+# NOTICE
+This wiki page is more than likely NOT up-to-date. You are encouraged to look at the source code for [cf_include.inc](https://github.com/SupremeSpookmaster/Chaos-Fortress/blob/main/addons/sourcemod/scripting/include/cf_include.inc) and read all of the forwards and natives there instead.
+
 ### This wiki page outlines all of *Chaos Fortress*' forwards and natives, alongside descriptions of what they do and how they are intended to be used. 
 **NOTICE: In order to use any of these, you must `#include <cf_include>`.**
 
